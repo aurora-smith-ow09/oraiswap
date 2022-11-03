@@ -1,6 +1,6 @@
 use cosmwasm_schema::write_api;
 
-use oraiswap::oracle::{InstantiateMsg, OracleMsg as ExecuteMsg, OracleQuery as QueryMsg};
+use oraiswap::oracle::{ExecuteMsg, InstantiateMsg, QueryMsg};
 
 fn main() {
     write_api! {
